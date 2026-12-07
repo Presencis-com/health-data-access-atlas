@@ -20,9 +20,8 @@ const fieldTypes = {
 const fields = Object.keys(fieldTypes);
 const routeTypes = new Set(['research-access', 'device-evidence', 'privacy-rule']);
 const canonical = new Set([
-  'https://presencis.com/regulations/',
-  'https://presencis.com/regulations/ehds/',
-  'https://presencis.com/solutions/aegis/',
+  'https://huggingface.co/spaces/presencis/health-data-access-explorer',
+  'https://github.com/Presencis-com/health-data-access-atlas',
 ]);
 const primaryHosts = new Set([
   'digital.nhs.uk', 'eur-lex.europa.eu', 'findata.fi', 'health.ec.europa.eu',
@@ -94,7 +93,7 @@ function markdown(rows) {
       `- Disclosure controls expected: ${row.disclosure_control_expected ? 'Yes' : 'No'}`,
       `- Dates and timing: ${row.key_milestones_or_timelines}`,
       ...row.official_source_urls.map((url, index) => `- [Official source ${index + 1}](${url})`),
-      `- [Presencis regulation reference](${row.presencis_canonical_url})`, '',
+      `- [Interactive explorer reference](${row.presencis_canonical_url})`, '',
     ]),
   ].join('\n');
 }

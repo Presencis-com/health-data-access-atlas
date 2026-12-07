@@ -16,7 +16,7 @@ const gateway = {
   disclosure_control_expected: true,
   key_milestones_or_timelines: 'Example timeline',
   official_source_urls: ['https://health.ec.europa.eu/example'],
-  presencis_canonical_url: 'https://presencis.com/regulations/',
+  presencis_canonical_url: 'https://huggingface.co/spaces/presencis/health-data-access-explorer',
 };
 
 test('rejects missing primary sources', () => {

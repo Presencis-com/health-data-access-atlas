@@ -15,7 +15,7 @@ Flags describe the named route and its scope. Check the cited rules for the spec
 - Dates and timing: In force 26 March 2025. General application and specified secondary-use provisions from 26 March 2027. Chapter IV generally applies from 26 March 2029 and specified additional data categories from 26 March 2031. Article 68 allows three months to decide a complete permit application, extendable by three months with notice and reasons. Article 73 requires permits to use a secure processing environment with only non-personal data downloadable.
 - [Official source 1](https://publications.europa.eu/resource/cellar/531b8c37-f962-11ef-b7db-01aa75ed71a1.0006.01/DOC_1)
 - [Official source 2](https://health.ec.europa.eu/ehealth-digital-health-and-care/european-health-data-space-regulation-ehds_en)
-- [Presencis regulation reference](https://presencis.com/regulations/ehds/)
+- [Interactive explorer reference](https://huggingface.co/spaces/presencis/health-data-access-explorer)
 
 ## Finland · Findata
 
@@ -30,7 +30,7 @@ Flags describe the named route and its scope. Check the cited rules for the spec
 - [Official source 1](https://www.finlex.fi/fi/lainsaadanto/2019/552)
 - [Official source 2](https://findata.fi/en/permits/)
 - [Official source 3](https://findata.fi/en/kapseli/)
-- [Presencis regulation reference](https://presencis.com/regulations/)
+- [Interactive explorer reference](https://huggingface.co/spaces/presencis/health-data-access-explorer)
 
 ## Germany · BfArM Research Data Centre for Health (FDZ Gesundheit)
 
@@ -46,7 +46,7 @@ Flags describe the named route and its scope. Check the cited rules for the spec
 - [Official source 2](https://www.gesetze-im-internet.de/sgb_5/__303e.html)
 - [Official source 3](https://www.bfarm.de/DE/Das-BfArM/Aufgaben/Datenzugangs-und-Koordinierungsstelle/_node.html)
 - [Official source 4](https://www.forschungsdatenzentrum-gesundheit.de/infoportal/antragsvorbereitung/allgemeines)
-- [Presencis regulation reference](https://presencis.com/regulations/)
+- [Interactive explorer reference](https://huggingface.co/spaces/presencis/health-data-access-explorer)
 
 ## France · Health Data Hub (Plateforme des données de santé) / SNDS
 
@@ -61,7 +61,7 @@ Flags describe the named route and its scope. Check the cited rules for the spec
 - [Official source 1](https://www.cnil.fr/fr/demande-dautorisation-dune-recherche-en-sante-les-informations-fournir-et-les-criteres-doctroi)
 - [Official source 2](https://www.health-data-hub.fr/starter-kit)
 - [Official source 3](https://www.health-data-hub.fr/page/kit-documentaire-acces-base-de-donnees-catalogue-snds)
-- [Presencis regulation reference](https://presencis.com/regulations/)
+- [Interactive explorer reference](https://huggingface.co/spaces/presencis/health-data-access-explorer)
 
 ## United Kingdom · NHS England Secure Data Environment and Data Access Request Service
 
@@ -76,7 +76,7 @@ Flags describe the named route and its scope. Check the cited rules for the spec
 - [Official source 1](https://www.gov.uk/government/publications/secure-data-environment-policy-guidelines/secure-data-environment-for-nhs-health-and-social-care-data-policy-guidelines)
 - [Official source 2](https://digital.nhs.uk/services/data-access-request-service-dars)
 - [Official source 3](https://digital.nhs.uk/services/secure-data-environment-service)
-- [Presencis regulation reference](https://presencis.com/regulations/)
+- [Interactive explorer reference](https://huggingface.co/spaces/presencis/health-data-access-explorer)
 
 ## United Kingdom · Medicines and Healthcare products Regulatory Agency (MHRA)
 
@@ -93,7 +93,7 @@ Flags describe the named route and its scope. Check the cited rules for the spec
 - [Official source 3](https://www.gov.uk/government/publications/software-and-ai-as-a-medical-device-change-programme/software-and-ai-as-a-medical-device-change-programme-roadmap)
 - [Official source 4](https://www.legislation.gov.uk/eur/2016/679/contents)
 - [Official source 5](https://www.legislation.gov.uk/ukpga/2018/12/contents)
-- [Presencis regulation reference](https://presencis.com/regulations/)
+- [Interactive explorer reference](https://huggingface.co/spaces/presencis/health-data-access-explorer)
 
 ## United States · Food and Drug Administration (FDA)
 
@@ -107,7 +107,7 @@ Flags describe the named route and its scope. Check the cited rules for the spec
 - Dates and timing: The cited final change-control-plan guidance is dated August 2025. Review timing depends on the applicable device submission pathway.
 - [Official source 1](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/marketing-submission-recommendations-predetermined-change-control-plan-artificial-intelligence)
 - [Official source 2](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/evaluation-and-reporting-age-race-and-ethnicity-specific-data-medical-device-clinical-studies)
-- [Presencis regulation reference](https://presencis.com/regulations/)
+- [Interactive explorer reference](https://huggingface.co/spaces/presencis/health-data-access-explorer)
 
 ## United States · HIPAA Privacy Rule de-identification
 
@@ -120,7 +120,7 @@ Flags describe the named route and its scope. Check the cited rules for the spec
 - Disclosure controls expected: Yes
 - Dates and timing: Apply and document the chosen de-identification method before treating data as de-identified. The rule does not set a permit decision clock.
 - [Official source 1](https://www.govinfo.gov/content/pkg/CFR-2025-title45-vol2/xml/CFR-2025-title45-vol2-sec164-514.xml)
-- [Presencis regulation reference](https://presencis.com/regulations/)
+- [Interactive explorer reference](https://huggingface.co/spaces/presencis/health-data-access-explorer)
 
 ## Canada · Health Canada and provincial health-data routes
 
@@ -134,7 +134,7 @@ Flags describe the named route and its scope. Check the cited rules for the spec
 - Dates and timing: The cited pre-market guidance is dated 1 April 2026. Timing for provincial data access depends on the custodian and province.
 - [Official source 1](https://www.canada.ca/en/health-canada/services/drugs-health-products/medical-devices/application-information/guidance-documents/pre-market-guidance-machine-learning-enabled-medical-devices.html)
 - [Official source 2](https://www.ontario.ca/laws/statute/04p03)
-- [Presencis regulation reference](https://presencis.com/regulations/)
+- [Interactive explorer reference](https://huggingface.co/spaces/presencis/health-data-access-explorer)
 
 ## Australia · Therapeutic Goods Administration (TGA)
 
@@ -148,7 +148,7 @@ Flags describe the named route and its scope. Check the cited rules for the spec
 - Dates and timing: Check the applicable conformity assessment and inclusion process before supplying regulated software. Timing varies by classification and route.
 - [Official source 1](https://www.legislation.gov.au/C2004A03952/latest/text)
 - [Official source 2](https://www.legislation.gov.au/F2002B00237/latest/text)
-- [Presencis regulation reference](https://presencis.com/regulations/)
+- [Interactive explorer reference](https://huggingface.co/spaces/presencis/health-data-access-explorer)
 
 ## Hong Kong · Hospital Authority research data access and Data Collaboration Lab (HADCL)
 
@@ -164,4 +164,4 @@ Flags describe the named route and its scope. Check the cited rules for the spec
 - [Official source 2](https://www3.ha.org.hk/data/dcl/)
 - [Official source 3](https://www3.ha.org.hk/data/Provision/Index/)
 - [Official source 4](https://www3.ha.org.hk/data/Provision/ApplicationProcedure)
-- [Presencis regulation reference](https://presencis.com/regulations/)
+- [Interactive explorer reference](https://huggingface.co/spaces/presencis/health-data-access-explorer)

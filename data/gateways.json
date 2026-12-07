@@ -23,7 +23,7 @@
       "https://publications.europa.eu/resource/cellar/531b8c37-f962-11ef-b7db-01aa75ed71a1.0006.01/DOC_1",
       "https://health.ec.europa.eu/ehealth-digital-health-and-care/european-health-data-space-regulation-ehds_en"
     ],
-    "presencis_canonical_url": "https://presencis.com/regulations/ehds/"
+    "presencis_canonical_url": "https://huggingface.co/spaces/presencis/health-data-access-explorer"
   },
   {
     "gateway_id": "fi-findata",
@@ -47,7 +47,7 @@
       "https://findata.fi/en/permits/",
       "https://findata.fi/en/kapseli/"
     ],
-    "presencis_canonical_url": "https://presencis.com/regulations/"
+    "presencis_canonical_url": "https://huggingface.co/spaces/presencis/health-data-access-explorer"
   },
   {
     "gateway_id": "de-fdz",
@@ -71,7 +71,7 @@
       "https://www.bfarm.de/DE/Das-BfArM/Aufgaben/Datenzugangs-und-Koordinierungsstelle/_node.html",
       "https://www.forschungsdatenzentrum-gesundheit.de/infoportal/antragsvorbereitung/allgemeines"
     ],
-    "presencis_canonical_url": "https://presencis.com/regulations/"
+    "presencis_canonical_url": "https://huggingface.co/spaces/presencis/health-data-access-explorer"
   },
   {
     "gateway_id": "fr-snds",
@@ -94,7 +94,7 @@
       "https://www.health-data-hub.fr/starter-kit",
       "https://www.health-data-hub.fr/page/kit-documentaire-acces-base-de-donnees-catalogue-snds"
     ],
-    "presencis_canonical_url": "https://presencis.com/regulations/"
+    "presencis_canonical_url": "https://huggingface.co/spaces/presencis/health-data-access-explorer"
   },
   {
     "gateway_id": "uk-nhs-sde",
@@ -117,7 +117,7 @@
       "https://digital.nhs.uk/services/data-access-request-service-dars",
       "https://digital.nhs.uk/services/secure-data-environment-service"
     ],
-    "presencis_canonical_url": "https://presencis.com/regulations/"
+    "presencis_canonical_url": "https://huggingface.co/spaces/presencis/health-data-access-explorer"
   },
   {
     "gateway_id": "uk-mhra",
@@ -142,7 +142,7 @@
       "https://www.legislation.gov.uk/eur/2016/679/contents",
       "https://www.legislation.gov.uk/ukpga/2018/12/contents"
     ],
-    "presencis_canonical_url": "https://presencis.com/regulations/"
+    "presencis_canonical_url": "https://huggingface.co/spaces/presencis/health-data-access-explorer"
   },
   {
     "gateway_id": "us-fda",
@@ -164,7 +164,7 @@
       "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/marketing-submission-recommendations-predetermined-change-control-plan-artificial-intelligence",
       "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/evaluation-and-reporting-age-race-and-ethnicity-specific-data-medical-device-clinical-studies"
     ],
-    "presencis_canonical_url": "https://presencis.com/regulations/"
+    "presencis_canonical_url": "https://huggingface.co/spaces/presencis/health-data-access-explorer"
   },
   {
     "gateway_id": "us-hipaa",
@@ -184,7 +184,7 @@
     "official_source_urls": [
       "https://www.govinfo.gov/content/pkg/CFR-2025-title45-vol2/xml/CFR-2025-title45-vol2-sec164-514.xml"
     ],
-    "presencis_canonical_url": "https://presencis.com/regulations/"
+    "presencis_canonical_url": "https://huggingface.co/spaces/presencis/health-data-access-explorer"
   },
   {
     "gateway_id": "ca-health-canada",
@@ -206,7 +206,7 @@
       "https://www.canada.ca/en/health-canada/services/drugs-health-products/medical-devices/application-information/guidance-documents/pre-market-guidance-machine-learning-enabled-medical-devices.html",
       "https://www.ontario.ca/laws/statute/04p03"
     ],
-    "presencis_canonical_url": "https://presencis.com/regulations/"
+    "presencis_canonical_url": "https://huggingface.co/spaces/presencis/health-data-access-explorer"
   },
   {
     "gateway_id": "au-tga",
@@ -227,7 +227,7 @@
       "https://www.legislation.gov.au/C2004A03952/latest/text",
       "https://www.legislation.gov.au/F2002B00237/latest/text"
     ],
-    "presencis_canonical_url": "https://presencis.com/regulations/"
+    "presencis_canonical_url": "https://huggingface.co/spaces/presencis/health-data-access-explorer"
   },
   {
     "gateway_id": "hk-hadcl",
@@ -251,6 +251,6 @@
       "https://www3.ha.org.hk/data/Provision/Index/",
       "https://www3.ha.org.hk/data/Provision/ApplicationProcedure"
     ],
-    "presencis_canonical_url": "https://presencis.com/regulations/"
+    "presencis_canonical_url": "https://huggingface.co/spaces/presencis/health-data-access-explorer"
   }
 ]
